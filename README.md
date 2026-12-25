@@ -38,7 +38,7 @@
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| [pike-ai-kb](https://github.com/TheSmuks/pike-ai-kb) | Curated, runtime-verified knowledge base — 130+ stdlib modules, MCP server | Active |
+| [pike-agent-skills](https://github.com/TheSmuks/pike-agent-skills) | Agent skills for Pike development — module layout, testing, runtime discovery, builds | Active |
 
 ## Ecosystem
 
@@ -68,7 +68,7 @@ graph TD
     end
 
     subgraph "AI Support"
-        KB[pike-ai-kb]
+        SK[pike-agent-skills]
     end
 
     P --> PVM
@@ -124,7 +124,7 @@ git submodule update --remote
 3. Develop          →  pike-language-server (LSP for IDE support)
 4. Test             →  punit-tests (JUnit-style testing framework)
 5. Debug            →  pike-introspect (runtime introspection)
-6. AI Assist        →  pike-ai-kb (knowledge base + MCP tools)
+6. AI Assist        →  pike-agent-skills (skills for coding agents)
 ```
 
 <details>

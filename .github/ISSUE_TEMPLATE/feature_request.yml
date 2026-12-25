@@ -24,7 +24,7 @@ body:
       - tree-sitter-pike
       - pike-ast
       - pmp-showcase
-      - pike-ai-kb
+      - pike-agent-skills
       - pmp-example-module
       - pike-lsp
       - pike-cookbook

@@ -43,7 +43,6 @@ pike-dev/              # Hub repository
 │   ├── tree-sitter-pike/
 │   ├── pike-ast/
 │   ├── pmp-showcase/
-│   ├── pike-ai-kb/
 │   ├── pmp-example-module/
 │   ├── pike-lsp/      # Maintenance mode
 │   └── pike-cookbook/
