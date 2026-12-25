@@ -34,7 +34,7 @@ graph TD
     end
 
     subgraph "AI Support"
-        KB[pike-ai-kb]
+        SK[pike-agent-skills]
     end
 
     P --> PVM
@@ -87,7 +87,7 @@ graph TD
 
 | Project | Description |
 |---------|-------------|
-| `pike-ai-kb` | Knowledge base for AI code generation |
+| `pike-agent-skills` | Skills for coding agents: module layout, testing, runtime discovery, builds |
 | `pike-introspect` | Provides agent skill for LLM-assisted development |
 
 ## Dependency Graph
@@ -126,7 +126,7 @@ The hub repo (`pike-dev`) only tracks commit references via `.gitmodules`.
 3. **Development**: `pike-language-server` for IDE support
 4. **Testing**: `punit-tests` for test automation
 5. **Introspection**: `pike-introspect` for debugging
-6. **AI Assistance**: `pike-ai-kb` for code generation
+6. **AI Assistance**: `pike-agent-skills` for coding agents
 
 ## Inter-project Dependencies
 
